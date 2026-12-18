@@ -2,7 +2,7 @@
 
 I'm Joseph Udomason
 
-💻 Software Developer (React, React-Native, Next.js, TypeScript, JavaScript, Node, Express)
+💻 Software Developer (React, React-Native, Next.js, TypeScript, JavaScript, Node, Express, SQL)
 
 💻 Technical Writer, Tester & SEO Specialist
 
